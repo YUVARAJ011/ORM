@@ -17,7 +17,22 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 Orders
 
 # PROGRAM
+        from django.db import models
+        from django.contrib import admin
+        class Book(models.Model):
+            name=models.CharField(max_length=30)
+            author=models.CharField(max_length=50)
+            coauthor=models.CharField(max_length=25)
+            genre=models.CharField(max_length=100)
+            price=models.IntegerField()
+            
+        class BookAdmin(admin.ModelAdmin):
+            list_display=('name','author','coauthor','genre','price')
+
 # OUTPUT
+<img width="1453" height="805" alt="Screenshot 2026-12-09 115433" src="https://github.com/user-attachments/assets/b7891098-cff3-41f9-a3fa-27a506a3a17a" />
+
+
 Include the screenshot of your admin page.
 
 # RESULT
